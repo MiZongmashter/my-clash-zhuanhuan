@@ -353,7 +353,8 @@ proxy-groups:
     tolerance: 50
   - name: 🇬🇧 英国节点
     include-all: true
-    filter: (?i)英国|英格兰|伦敦|曼彻斯特|UK|GB|United Kingdom|Britain|England|London|Manchester
+    filter: '(?i)🇬🇧|英国|英格兰|伦敦|曼彻斯特|United[ _-]?Kingdom|Britain|England|London|Manchester|(^|[^a-z0-9])(UK|GB)[0-9]*([^a-z0-9]|$)'
+    exclude-filter: '(?i)剩余|流量|到期|过期|有效期|重置|traffic|expire|expiry|expiration|remaining|quota|reset|[0-9]\s*[KMGT]i?B([^a-z]|$)'
     type: url-test
     interval: 300
     tolerance: 50

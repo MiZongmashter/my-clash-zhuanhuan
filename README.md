@@ -57,6 +57,7 @@
 - 规则源来自ACL4SSR、blackmatrix7等第三方维护的规则库
 - 自定义规则统一维护在 [MiZongmashter/Ruleset](https://github.com/MiZongmashter/Ruleset)
 - 建议定期更新规则以获取最新的分流效果
+- 英国组支持英国国旗、地名及独立的 `UK`/`GB` 短码（如 `UK01`、`GB-01`），并排除流量、到期状态和数字容量，避免把 `Traffic: 91.9 GB / 200 GB` 当作英国节点。`01 GB` 等歧义名称会被当作容量排除，建议改为 `GB-01`；`UK 01 | 1 Gbps` 这类速率标注可保留。更新后需重新应用覆写；使用 INI 的订阅需重新转换并刷新配置。
 
 ## 📦 依赖
 
